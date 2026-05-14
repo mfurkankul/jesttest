@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# MS Office geçici/kilit dosyaları
+~$*
+*.tmp

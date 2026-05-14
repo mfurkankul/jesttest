@@ -1,0 +1,48 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DiscountEngine invoice snapshot should produce a stable invoice for a known scenario 1`] = `
+{
+  "appliedCoupons": [
+    "TECH15",
+    "SAVE20",
+  ],
+  "breakdown": [
+    {
+      "code": "TECH15",
+      "discount": 150,
+      "freeShipping": false,
+      "type": "CATEGORY_PERCENTAGE",
+    },
+    {
+      "code": "SAVE20",
+      "discount": 20,
+      "freeShipping": false,
+      "type": "FIXED_AMOUNT",
+    },
+  ],
+  "finalTotal": 1030,
+  "freeShipping": false,
+  "subtotal": 1200,
+  "totalDiscount": 170,
+}
+`;
+
+exports[`DiscountEngine invoice snapshot should produce a stable invoice when only free shipping applies 1`] = `
+{
+  "appliedCoupons": [
+    "FREESHIP",
+  ],
+  "breakdown": [
+    {
+      "code": "FREESHIP",
+      "discount": 0,
+      "freeShipping": true,
+      "type": "FREE_SHIPPING",
+    },
+  ],
+  "finalTotal": 500,
+  "freeShipping": true,
+  "subtotal": 500,
+  "totalDiscount": 0,
+}
+`;

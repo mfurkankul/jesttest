@@ -1,0 +1,38 @@
+{
+  "name": "trendyshop-jest-demo",
+  "version": "1.0.0",
+  "description": "E-Commerce Order Engine — JEST (JavaScript Testing Framework) Demo Project for Software Quality Assurance and Testing Course",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:cart": "jest src/cart",
+    "test:discount": "jest src/discount",
+    "test:payment": "jest src/payment",
+    "test:integration": "jest src/integration",
+    "test:verbose": "jest --verbose",
+    "ui": "npx http-server ui -p 8080 -o"
+  },
+  "keywords": ["jest", "testing", "e-commerce", "unit-test", "mock", "snapshot"],
+  "author": "Group 7 — Muzaffer Furkan Kul, Kerem Ozalay, Atakan Ergiturk",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "axios": "^1.7.2"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "verbose": true,
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/**/*.test.js",
+      "!src/**/index.js"
+    ],
+    "coverageDirectory": "coverage",
+    "coverageReporters": ["text", "lcov", "html"]
+  }
+}
